@@ -1,23 +1,44 @@
-# 👋 ¡Hola, soy Milenko Milic M.!
+# Milenko Milic M.
 
-Soy un **Desarrollador Backend** con más de 2 años de experiencia en el diseño y desarrollo de soluciones escalables. Me especializo en **Python**, **Django**, **Java**, **Spring Boot** e **Integración de inteligencias artificiales a aplicaciones web con AWS Bedrock**, creando aplicaciones que optimizan procesos y generan valor. Algunos logros destacados incluyen:
+**Arquitecto de Soluciones CLM (DocuSign) · Ingeniero de Software** · Santiago, Chile
 
-- 🚀 Desarrollé una plataforma de licitaciones automatizada con IA para Mercado Público, gestionando 500+ transacciones mensuales y reduciendo tiempos en un 30%.
-- 🛠️ Diseñé sistemas de gestión de tickets con Spring Boot y JavaScript, soportando a más de 400 usuarios internos.
-- ⚙️ Automatice flujos de trabajo con Airflow y PowerAutomate, disminuyendo errores manuales en un 35%.
+[English version](README.en.md)
 
-### 🛠️ Tecnologías y Herramientas
-- **Lenguajes:** Python, Java, JavaScript, PHP  
-- **Frameworks:** Django, Spring Boot  
-- **Bases de datos:** PostgreSQL, SQL Server  
-- **Otros:** AWS, Git, APIs RESTful, microservicios, Scrum  
+Diseño e implemento soluciones de gestión de contratos de punta a punta: desde levantar la necesidad con el cliente hasta la salida a producción. Mi especialidad es **DocuSign CLM**: automatizar el ciclo de vida del contrato e integrarlo con **eSignature** vía API. Tres años de experiencia en desarrollo, integración de sistemas y automatización de procesos.
 
-### 🌟 Proyectos Destacados
-- **[TruequeApp](https://github.com/milenkomilic/trueque-app)**: Plataforma backend/frontend con Django para intercambiar bienes.
-- **[Spring Boot REST CRUD](https://github.com/milenkomilic/springboot-rest-crud)**: API RESTful para gestión de estudiantes con Spring Boot.
+## Qué hago hoy
 
-### 📫 Conéctate conmigo
-- 📧 [kenkomilic@gmail.com](mailto:kenkomilic@gmail.com)  
-- 🔗 [LinkedIn](https://linkedin.com/in/milenkomilic)  
+Implementation Consultant y Arquitecto de Soluciones CLM en **Novandi**, partner Gold de DocuSign.
 
-💡 Actualmente estoy buscando oportunidades para colaborar en proyectos innovadores. ¡Hablemos!
+- Alrededor de 12 implementaciones de DocuSign CLM con integraciones por API entre CLM y eSignature, para clientes corporativos de distintas industrias.
+- Defino la arquitectura de cada solución: modelo documental, workflows de aprobación, enrutamiento e integraciones REST.
+- Desarrollo eForms en HTML/JavaScript y plantillas con lógica condicional para generar, revisar, aprobar y enviar a firma contratos.
+- Participo en la preventa junto al equipo comercial (descubrimiento, demos, alcance y estimación) y trabajo en terreno con el cliente durante todo el proyecto.
+
+## Stack
+
+- **DocuSign:** CLM (SpringCM), eSignature, Admin API, eForms, Workflows, Document Generation
+- **Lenguajes:** C# / .NET, Python, Java, JavaScript, SQL, PHP
+- **Frameworks:** Spring Boot, Django, FastAPI, Angular
+- **Integración y automatización:** APIs REST, webhooks, n8n, Power Automate, Apache Airflow, vncdotool
+- **Datos e IA:** PostgreSQL, SQL Server, SQLite, AWS Bedrock, scikit-learn
+- **Infraestructura:** Windows, Linux, VMware, Git
+
+## Proyectos
+
+- **[licitaciones-mercado-publico](https://github.com/milenkomilic/licitaciones-mercado-publico)**: descarga a diario las licitaciones de Mercado Público, extrae palabras clave con NLP y las prioriza con IA según la cartera de clientes de cada ejecutivo.
+  `Python` `Django` `PostgreSQL` `AWS Bedrock`
+- **[puente-lan](https://github.com/milenkomilic/puente-lan)**: hub autoalojado para compartir texto y archivos entre los equipos de una red local desde el navegador, sin instalar nada en los clientes.
+  `Python` `FastAPI` `SQLite` `WebSocket`
+- **[vnc-vm-automation](https://github.com/milenkomilic/vnc-vm-automation)**: automatización de máquinas virtuales sin instalar nada en ellas; el host las controla por VNC con reconocimiento de imagen, teclado y mouse.
+  `Python` `vncdotool` `VMware`
+- **[n8n-onboarding-contratos](https://github.com/milenkomilic/n8n-onboarding-contratos)**: flujo local de gestión de contratos al estilo CLM: generación, revisión y aprobación.
+  `n8n` `Python`
+
+## Experiencia previa
+
+**Pares y Álvarez** (2023–2024): desarrollo full-stack con Java/Spring Boot, C#/.NET, Python y Angular sobre servicios en producción; un sistema de tickets de TI con correos accionables vía webhooks que eliminó la gestión manual del proceso, y un sistema de monitoreo con alertas y diagnóstico automático (Airflow, SQL Server, ChatGPT API).
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/milenkomilic) · [kenkomilic@gmail.com](mailto:kenkomilic@gmail.com)
