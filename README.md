@@ -1,19 +1,18 @@
 # Milenko Milic M.
 
-**Arquitecto de Soluciones CLM (DocuSign) · Ingeniero de Software** · Santiago, Chile
+**Jefe de Proyectos TI · Arquitecto de Soluciones · Ingeniero de Software** · Santiago, Chile
 
 [English version](README.en.md)
 
-Diseño e implemento soluciones de gestión de contratos de punta a punta: desde levantar la necesidad con el cliente hasta la salida a producción. Mi especialidad es **DocuSign CLM**: automatizar el ciclo de vida del contrato e integrarlo con **eSignature** vía API. Tres años de experiencia en desarrollo, integración de sistemas y automatización de procesos.
+Lidero proyectos de software a la medida e implementaciones de software, desde levantar la necesidad con el negocio hasta la salida a producción. Vengo del mundo de la arquitectura de soluciones y el desarrollo, especialmente **DocuSign CLM** e integraciones con **eSignature** vía API, lo que me permite conversar de igual a igual con equipos técnicos, usuarios y proveedores. Más de tres años de experiencia en desarrollo, integración de sistemas y automatización de procesos.
 
 ## Qué hago hoy
 
-Implementation Consultant y Arquitecto de Soluciones CLM en **Novandi**, partner Gold de DocuSign.
+Jefe de Proyectos (Project Lead) en el área de TI de **SQM Yodo Nutrición Vegetal**, empresa minera chilena.
 
-- Alrededor de 12 implementaciones de DocuSign CLM con integraciones por API entre CLM y eSignature, para clientes corporativos de distintas industrias.
-- Defino la arquitectura de cada solución: modelo documental, workflows de aprobación, enrutamiento e integraciones REST.
-- Desarrollo eForms en HTML/JavaScript y plantillas con lógica condicional para generar, revisar, aprobar y enviar a firma contratos.
-- Participo en la preventa junto al equipo comercial (descubrimiento, demos, alcance y estimación) y trabajo en terreno con el cliente durante todo el proyecto.
+- Lidero proyectos de desarrollo de software a la medida e implementaciones de software para las áreas de negocio.
+- Coordino requerimientos, alcance, planificación y entregables con usuarios, equipos técnicos y proveedores.
+- Evalúo alternativas técnicas e integraciones con los sistemas existentes de la compañía.
 
 ## Stack
 
@@ -23,6 +22,7 @@ Implementation Consultant y Arquitecto de Soluciones CLM en **Novandi**, partner
 - **Integración y automatización:** APIs REST, webhooks, n8n, Power Automate, Apache Airflow, vncdotool
 - **Datos e IA:** PostgreSQL, SQL Server, SQLite, AWS Bedrock, scikit-learn
 - **Infraestructura:** Windows, Linux, VMware, Git
+- **Gestión:** levantamiento de requerimientos, definición de alcance, planificación y seguimiento, preventa técnica
 
 ## Proyectos
 
@@ -36,6 +36,8 @@ Implementation Consultant y Arquitecto de Soluciones CLM en **Novandi**, partner
   `n8n` `Python`
 
 ## Experiencia previa
+
+**Novandi**, partner Gold de DocuSign (2025–2026): Implementation Consultant y Arquitecto de Soluciones CLM. Alrededor de 12 implementaciones de DocuSign CLM con integraciones por API entre CLM y eSignature para clientes corporativos de distintas industrias. Definí la arquitectura de cada solución (modelo documental, workflows de aprobación, enrutamiento e integraciones REST), desarrollé eForms en HTML/JavaScript y plantillas con lógica condicional, y participé en la preventa y en terreno con el cliente durante todo el proyecto.
 
 **Pares y Álvarez** (2023–2024): desarrollo full-stack con Java/Spring Boot, C#/.NET, Python y Angular sobre servicios en producción; un sistema de tickets de TI con correos accionables vía webhooks que eliminó la gestión manual del proceso, y un sistema de monitoreo con alertas y diagnóstico automático (Airflow, SQL Server, ChatGPT API).
 
